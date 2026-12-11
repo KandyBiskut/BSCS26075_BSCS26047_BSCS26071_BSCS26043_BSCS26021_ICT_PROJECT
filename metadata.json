@@ -1,0 +1,6 @@
+{
+  "name": "HalalScan",
+  "description": "AI-powered packaging and barcode scanner that verifies Halal status, breaks down nutrition and recipes, and calculates your Halal-only grocery checkout total.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

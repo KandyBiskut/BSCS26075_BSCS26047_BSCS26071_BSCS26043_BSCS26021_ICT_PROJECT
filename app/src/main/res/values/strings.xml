@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">HalalScan</string>
+    <string name="arabic_halal">حلال</string>
+    <string name="home_subtitle">Packaging &amp; Barcode Auditor</string>
+    <string name="action_single_item">Single Item</string>
+    <string name="action_single_item_desc">Scan packaging, barcode, or ask nutrition AI</string>
+    <string name="action_cart">Cart</string>
+    <string name="action_cart_desc">Verified Halal-only pre-checkout list</string>
+    <string name="scanner_title">Single Item Inspector</string>
+    <string name="cart_title">Halal Cart</string>
+    <string name="back_cd">Navigate back</string>
+    <string name="capture_photo">Capture Label</string>
+    <string name="upload_photo">Upload Photo</string>
+    <string name="search_hint">Enter barcode or product name…</string>
+    <string name="scan_action">Inspect</string>
+    <string name="ask_ai_label">Ask Nutrition &amp; Recipe AI</string>
+    <string name="ask_ai_prompt_1">How many calories and grams of sugar are per serving?</string>
+    <string name="ask_ai_prompt_2">Suggest a healthy recipe or swap using this item...</string>
+    <string name="ask_ai_prompt_3">Is this high in protein or ultra-processed?</string>
+    <string name="verdict_halal">HALAL</string>
+    <string name="verdict_haram">HARAM</string>
+    <string name="add_to_halal_cart">Add to Halal Cart</string>
+    <string name="blocked_haram_cart">Blocked from Halal Cart</string>
+    <string name="expected_subtotal">Expected Subtotal</string>
+    <string name="expected_tax">Expected Tax (16%)</string>
+    <string name="grand_total">Total</string>
+    <string name="clear_cart">Clear Cart</string>
+    <string name="remove_item_cd">Remove item from cart</string>
+    <string name="decrease_qty_cd">Decrease quantity</string>
+    <string name="increase_qty_cd">Increase quantity</string>
+    <string name="camera_permission_title">Camera Access for Packaging &amp; Barcode Scan</string>
+    <string name="camera_permission_body">Grant camera access to inspect product labels and read barcodes live, or use Upload Photo and Search below.</string>
+    <string name="grant_camera">Enable Camera</string>
+</resources>
